@@ -99,7 +99,7 @@ fun PersonListPreview() {
         Column {
             TitleText("Person List")
             PersonList(names = listOf(
-                "Ali", "Sara", "Ahmed", "Zara", "Mubashar", "Hassan",
+                "Hassan", "Sara", "Ahmed", "Zara", "Mubashar", "Hassan",
                 "Ayesha", "Bilal", "Fatima", "Omar", "Sana", "Usman",
                 "Hina", "Hamza", "Zain"
             ))
